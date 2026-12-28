@@ -9,7 +9,9 @@ https://portifolio-q0rr.onrender.com/
 - Claude
 - 21st.dev
 ## 📸 Preview
-<img width="985" height="576" alt="image" src="https://github.com/user-attachments/assets/6cbdc7ba-e67f-4cd1-bf1d-13c0bd9f0440" />
+<img width="1003" height="718" alt="image" src="https://github.com/user-attachments/assets/24753875-86cd-4bd1-95ce-fa6b76cbd6f3" />
+<img width="984" height="900" alt="image" src="https://github.com/user-attachments/assets/0c139fef-4304-4f77-8811-19660c1958d8" />
+
 
 ## MIT License
 
