@@ -2,6 +2,7 @@
 ## 🔗 Acesse
 https://portifolio-q0rr.onrender.com/
 
+
 ## 🛠 Tecnologias
 - HTML
 - CSS
@@ -14,8 +15,8 @@ https://portifolio-q0rr.onrender.com/
 <img width="1920" height="999" alt="image" src="https://github.com/user-attachments/assets/631592d5-03ab-4dc9-90a7-68bac1c27f3e" />
 <img width="1920" height="860" alt="image" src="https://github.com/user-attachments/assets/51d39777-2fff-4f5a-85b9-73aec0f00118" />
 
-## MIT License
 
+## MIT License
 Copyright (c) 2026 Emanuel Victor
 
 Permission is hereby granted, free of charge, to any person obtaining a copy...
